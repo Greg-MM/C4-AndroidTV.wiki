@@ -1,5 +1,12 @@
 # Android TV - Deep Links & URL Details
 
+## Emby
+|Allow Insecure|URL|Parameters|Action|
+|:---:|---|:---:|---|
+|?|embyatv://tv.emby.embyatv/direct|?|UNTESTED|
+|?|embyatv://tv.emby.embyatv/play|?|UNTESTED|
+|?|embyatv://tv.emby.embyatv/displayitem|?|UNTESTED|
+
 ## Pluto TV
 |Allow Insecure|URL|Parameters|Action|
 |:---:|---|:---:|---|
