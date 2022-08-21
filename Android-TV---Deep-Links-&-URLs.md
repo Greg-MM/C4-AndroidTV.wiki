@@ -3,9 +3,23 @@
 ## Emby
 |Allow Insecure|URL|Parameters|Action|
 |:---:|---|:---:|---|
-|?|embyatv://tv.emby.embyatv/direct|?|UNTESTED|
-|?|embyatv://tv.emby.embyatv/play|?|UNTESTED|
+|?|embyatv://tv.emby.embyatv/startapp|?|UNTESTED|
 |?|embyatv://tv.emby.embyatv/displayitem|?|UNTESTED|
+|?|embyatv://tv.emby.embyatv/play|?|UNTESTED|
+|?|embyatv://tv.emby.embyatv/direct|?|UNTESTED|
+
+## Netflix
+|Allow Insecure|URL|Parameters|Action|
+|:---:|---|:---:|---|
+|:unlock:|https://www.netflix.com/deeplink.*|?|UNTESTED|
+|:unlock:|https://www.netflix.com/browse|?|UNTESTED|
+|:unlock:|https://www.netflix.com/home|?|UNTESTED|
+|:unlock:|https://www.netflix.com/.*/home|?|UNTESTED|
+|:unlock:|https://www.netflix.com/watch.*|?|UNTESTED|
+|:unlock:|https://www.netflix.com/.*/watch.*|?|UNTESTED|
+|:unlock:|https://www.netflix.com/title.*|?|UNTESTED|
+|:unlock:|https://www.netflix.com/.*/title.*|?|UNTESTED|
+
 
 ## Pluto TV
 |Allow Insecure|URL|Parameters|Action|
